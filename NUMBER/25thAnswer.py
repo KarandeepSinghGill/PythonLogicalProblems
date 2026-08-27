@@ -1,7 +1,5 @@
 # Count the factors of a number.
 
-# Find all factors of a number.
-
 n = int(input("Type any number: "))
 c = 0
 if n > 0:
